@@ -1,5 +1,5 @@
 ### services and where to access them
-| service | purpose | container | url / ports |
+| service | purpose | container<br>maintainer | url / ports |
 | ------- | ------- | --------- | :---------: |
 | [plex](http://plex.tv) | movie / tv / music interface | [plexinc](https://hub.docker.com/r/plexinc/pms-docker/) | https://plex.${DOMAIN} <br> :32400 |
 | [traefik](https://traefik.io/) | reverse proxy | [traefik](https://hub.docker.com/_/traefik/) | https://traefik.${DOMAIN} <br> :80 <br> :443 |
