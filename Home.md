@@ -25,9 +25,9 @@
 | [htpcmanager](https://github.com/Hellowlol/HTPC-Manager) | dashboard / service organizer | [linuxserver](https://hub.docker.com/r/linuxserver/htpcmanager/) | https://htpcmanager.${DOMAIN} <br> :8085 |
 | [organizr](https://github.com/causefx/Organizr/) | dashboard / service organizer | [organizrtools](https://hub.docker.com/r/organizrtools/organizr-v2/) | https://organizr.${DOMAIN} <br> :8081 |
 | [portainer](https://portainer.io) | simple management UI for docker | [portainer](https://hub.docker.com/r/portainer/portainer/) | https://portainer.${DOMAIN} <br> :9000 |
-| [watchtower](https://github.com/v2tec/watchtower) | restarts refreshed containers | [v2tec](https://hub.docker.com/r/v2tec/watchtower/) | https://?????? |
-| [watcher](https://github.com/nosmokingbandit/Watcher3) | movie NZB & Torrent searcher | [linuxserver](https://hub.docker.com/r/linuxserver/watcher/) | https://?????? |
-| [muximux]() | php-based HTPC manager | [linuxserver](https://hub.docker.com/r/linuxserver/muximux/) | https://?????? |
-| [beets](http://beets.io/) | music library manager | [linuxserver](https://hub.docker.com/r/linuxserver/beets/) | https://?????? |
-| [cardigann](https://github.com/cardigann/cardigann) | indexing server | [linuxserver](https://hub.docker.com/r/linuxserver/cardigann/) | https://?????? |
-| [headphones](https://github.com/rembo10/headphones) | music management | [linuxserver](https://hub.docker.com/r/linuxserver/headphones/) | https://?????? |
+| [watchtower](https://github.com/v2tec/watchtower) | restarts refreshed containers | [v2tec](https://hub.docker.com/r/v2tec/watchtower/) | n/a |
+| [watcher](https://github.com/nosmokingbandit/Watcher3) | movie NZB & Torrent searcher | [linuxserver](https://hub.docker.com/r/linuxserver/watcher/) | https://watcher.${DOMAIN} <br> :9090 |
+| [muximux]() | php-based HTPC manager | [linuxserver](https://hub.docker.com/r/linuxserver/muximux/) | https://muximux.${DOMAIN} <br> :82 |
+| [beets](http://beets.io/) | music library manager | [linuxserver](https://hub.docker.com/r/linuxserver/beets/) | https://beets.${DOMAIN} <br> :8337 |
+| [cardigann](https://github.com/cardigann/cardigann) | indexing server | [linuxserver](https://hub.docker.com/r/linuxserver/cardigann/) | https://cardigann.${DOMAIN} <br> :5060 |
+| [headphones](https://github.com/rembo10/headphones) | music management | [linuxserver](https://hub.docker.com/r/linuxserver/headphones/) | https://headphones.${DOMAIN} <br> :8182 |
